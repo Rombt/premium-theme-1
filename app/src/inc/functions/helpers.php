@@ -10,7 +10,7 @@ defined( 'ABSPATH' ) || exit;
 /**
  * Get SVG icon markup by ID from the theme sprite.
  *
- * This function generates an inline <svg> element using a sprite file.
+ * This function generates an <svg> element using a sprite file.
  * It supports optional color variant, custom CSS classes, and adds
  * versioning based on the file modification time for cache busting.
  *

@@ -1,0 +1,647 @@
+
+
+
+
+   Образец библиотеки шаблонов:
+      https://library.keydesign.xyz/
+
+
+
+   Источник https://ru.screenresolution.org/
+   Наиболее часто используемые расширения экранов для создания адаптивной вёрстки включают:
+      360px x 800px
+      390px x 844px
+      430px x 932px
+      1280px x 720px x 1024px
+      1366px x 768px
+      1440px x 900px
+      1536px x 960px x 865px (Настольные компьютеры, широкоформатные мониторы)
+      1680px x 1050px
+      1920px x 1080px x 1200px (Настольные компьютеры, широкоформатные мониторы, Full HD)
+
+   Источник GPT
+   Наиболее часто используемые расширения экранов для создания адаптивной вёрстки включают:
+      320px (Мобильные устройства, портретная ориентация)
+      480px (Мобильные устройства, ландшафтная ориентация)
+      768px x 1366px x 1024px (Планшеты, портретная ориентация!!!)
+      1024px x 768px x 2048px(!) x 1024px (Планшеты, ландшафтная ориентация)
+      1280px x 720px x 800px x 1024px (Ноутбуки и настольные компьютеры)
+      1440px x 900px x 960px (Настольные компьютеры, широкоформатные мониторы)
+      1920px x 1080px x 1200px (Настольные компьютеры, широкоформатные мониторы, Full HD)
+
+   Распространённые соотношения сторон
+
+      16:9 – наиболее популярное соотношение для видео, баннеров, презентаций и фонов. Подходит для широкоформатных экранов.
+      4:3 – классическое соотношение для фотографий и видео, особенно для более старых форматов, таких как телевидение или проекторы.
+      1:1 – квадратные изображения, часто используемые для аватаров, иконок, графики или в социальных сетях, например, в Instagram.
+      3:2 – популярно для фотографий (особенно в фотокамерах), а также для некоторых баннеров и карточек на сайтах.
+      21:9 – широкоэкранное соотношение, чаще всего используемое для кино и видеоконтента в ультрашироком формате.
+      9:16 – вертикальное соотношение, актуальное для мобильного контента, особенно для историй в Instagram, TikTok и других вертикальных видеоформатов.
+      5:4 – используется для некоторых типов фотографий и изображений в социальных сетях, таких как посты в Facebook.
+
+отправка изменений в репозиторий Nimarim
+   git subtree push --prefix=app/src/assets/js/modules/nimarim nimarim main
+
+
+
+КАЖДЫЙ НОВЫЙ БЛОК ДОЛЖЕН БЫТЬ КОМПОНЕНТОМ!!!
+НЕ ПЕРЕХОДИТЬ К СЛЕДУЮЩЕМУ КОМПОНЕНТУ ПОКА ТЕКУЩИЙ НЕ ПРОТЕСТИРОВАН!!!!
+   на всех расширениях экрана
+   в разных родительских блоках
+
+
+=============================  Идеи по дизайну  =========================================
+   сосредоточится на контр-фигурах  блоков !!!
+
+   Интересный концепт
+      https://en.masahiromaruyama.com/
+
+   Интересные формы
+      https://colabs.com.au/
+
+      https://more-nutrition.webflow.io/
+         блок "You deserve the best. You deserve More: Iced Matcha Latte."
+
+      https://18.burocratik.com/?chapter1
+         блок внизу вьюпорта "Take your time"
+
+   смену экранов при скролле
+      в том числе и показ текста заголовков https://brant-paints.webflow.io/
+      https://www.sunhung.net/
+
+   Замена стандартным табам
+      блок "State of the art sensors" здесь https://www.heimdallpower.com/
+   Футер
+      последний экран вместо футера и то как он появляется на экране https://maggie-app.com/
+
+=============================  Идеи по анимации  =========================================
+   Заголовки блоков
+      "Our tech stack" здесь: https://www.heimdallpower.com/solutions
+
+   Смена блоков при скролле экрана "Benefits" https://sunmetalon.com/
+   Выпадание текста из за верхнего/нижнего края блока по символьно  https://www.radicalface.com/
+   https://www.captionfusion.com/
+      анимация блока, ховер карточек "What function you can get"
+      форма карточек "Your AI Avatar   Features"
+      слайдер, ховер карточек "The team"
+      слайдер "Testimonials"
+      бегущий текст
+   https://www.captionfusion.com/resources
+      подсветка курсора
+   https://www.captionfusion.com/resources/ai-avatar
+      анимация текста заголовков при скроле
+
+
+   Ховеры
+      https://stiff.madebybuzzworthy.com/
+         текст пунктов меню иконки
+         текст кнопки уезжает за границу кнопки на его место тот же текст только с другой стороны
+      https://www.designrigs.com/dummy-text
+         закрашивающий прямоугольник растёт из одного из углов охватывает текст пункта меню становясь фоном
+      https://www.thefauna.co.uk/work
+         ховер блока "From iconic brands to lesser-known power­houses"
+      https://more-nutrition.webflow.io
+         кнопка в хедере "Shop all"
+         слайдер в блоке "Chunky Flavour"
+      https://morenutrition.co.uk/products/more-protein-iced-matcha-latte?country=GB&shpxid=9a9ac546-be7d-41d1-b2d0-0e58e2adcb2d
+         фиксация фото продукта при скроле
+
+
+
+
+
+
+
+=============================  TODO  =============================
+
+   составить максимально полное описание функционала темы
+   из этого описания сформировать маркетинговые материалы для станицы темы на Envato
+   из этого описания сформировать полный и исчерпывающий список всего что необходимо проверить
+      функционал,
+      отображение в шаблонах
+      прочее
+      написание тестов!?
+
+   переписать эту функцию rmbt_get_redux_field() так что бы она отвечала требованиям безопасности Envato
+
+
+   // выполнение команд в консоли если она не доступна на хостинге
+      // run-wpcli.php
+      define( 'WP_USE_THEMES', false );
+      require_once __DIR__ . '/wp-load.php';
+      if ( php_sapi_name() !== 'cli' ) {
+         echo shell_exec( 'wp search-replace "http://multisite" "http://rombtnet.site" --all-tables' );
+      }
+
+
+      примеры для блока How We Work
+      https://logitic.rstheme.com/logistics/onepage/
+      https://seoc.fleexstudio.com/
+
+   форма поиска по сайту!!!
+
+   кастомный аватар, загруженный в comment_meta
+
+   кнопка скролла на верх страницы прижатая к нижнему краю экрана
+
+   подходят ли скруглённые углы для официальной темы или лучше острые
+   из админки определять какие поля формы есть обязательными а какие нет
+   из админки устанавливать количество слов для wp_trim_words( get_the_excerpt(), 10, '  [...]' );
+   -- Latest Blog Posts
+      из админки устанавливать для карточек  блока "Latest Blog Posts" выводить ли цитату записи
+      в правой колонке мог бы быть вертикальный слайдер
+      в левой закреплённые посты могли бы плавно сменять друг друга
+   -- добавить для всех строк
+      переводы
+      удаление опасных символов
+   -- Our Services block
+      добавить кнопку "Read more"
+   -- Custom Post Type “Contacts”
+         создать CPT для нескольких контактных точек (филиалы, офисы).
+
+   на реальном смартфоне бургер меню хедера не отображается пока не перевернёшь экран горизонтально!!!
+
+   иконка почты на расширениях меньше 600
+
+
+
+   слайдер на фоновое изображение в хероблок
+   подчёркивание пунктов меню хероблока про ховере
+
+   меню из bottom row в бургер
+
+   личный кабинет пользователя
+
+
+
+
+=============================  Среда тестирования WP тем   ============================
+   ++ Последняя стабильная версия WP на которую не устанавливались ни какие плагины       http://wp-clear-env/wp-admin/plugins.php
+      Конфигурация отладки (отладка включена, логирование ошибок включено)
+         define( 'WP_DEBUG', true );
+         define( 'WP_DEBUG_LOG', true );         // /wp-content/debug.log
+         define( 'WP_DEBUG_DISPLAY', true );     // на dev включено
+         define( 'SCRIPT_DEBUG', true );         // не минифицированные скрипты
+         @ini_set( 'display_errors', 1 );
+         error_reporting( E_ALL );
+
+   ++ PHP
+      установить в Laragon следующие версии php
+        ++ 7.4
+        ++ 8.0.9
+        ++ 8.1.9
+        ++ 8.2.9
+        ++- 8.3.9       ошибки при старте Apache, но сервер работает
+        ++- 8.4.9       ошибки при старте Apache, но сервер работает
+   ++ Code Style (Code Sniffers)
+      установил
+         композером PHPCS файл настроек для него   .phpcs.xml
+         расширение для VS Code phpsab  использует .vscode\settings.json и .phpcs.xml
+         Команды:
+            показать ошибки во всём проекте
+               D:\web\multisite\wp-content\themes\premium-theme-1\app\composer> vendor/bin/phpcs "../src"
+            авто исправление ошибок во всём проекте
+            D:\web\multisite\wp-content\themes\premium-theme-1\app\composer> vendor/bin/phpcbf "../src"
+      добавить вот этот стандарт
+         composer require --dev wptrt/wp-theme-review
+
+
+   SQL при условии что для работы с БД использовались только стандартные функции ядра WP тестировать на совместимость не нужно
+   SSl - думаю лучше всего делать это на реальном хостинге например infinityfree.com
+      нужно проверить secure cookies и mixed content
+      Проверить в DevTools консоль на наличие «Mixed Content»
+      Запросы формы, Ajax, кнопки идут на https
+      Проверить кастомные cookies → флаг secure
+      Проверить внешние скрипты и шрифты → https
+   Permalinks - ЧПУ
+      Включить «Название записи» (или другую ЧПУ-структуру).
+      Пройтись по страницам: посты, категории, архивы, custom post types.
+      Проверить, что URL ведёт на правильный шаблон, без 404.
+      Проверить ссылки в меню, виджетах, хлебных крошках.
+   Импортирован    Theme Unit Test / Theme Test Data
+
+=============================  Алгоритм подготовки темы к загрузке на Envato  ============================
+
+   Лог ошибок чист
+      WP_DEBUG
+         define( 'WP_DEBUG', true );
+         define( 'WP_DEBUG_LOG', true );         // /wp-content/debug.log
+         define( 'WP_DEBUG_DISPLAY', true );     // на dev включено
+         define( 'SCRIPT_DEBUG', true );         // не минифицированные скрипты
+      PHP_ERROR
+         error_reporting( E_ALL )
+      Консоль в браузере
+   Исправлены все ошибки
+      Theme Check
+      Envato Theme Check plugin
+   PHPCS (WordPress rules) — нет ошибок/опасных вызовов.
+   HTML/CSS валидаторы, SEO
+      axe – плагин для браузера, проверяет ошибки доступности на странице.
+      Lighthouse (Chrome DevTools) – показывает accessibility score, ошибки и рекомендации.
+      WAVE – онлайн-инструмент, подсвечивает проблемы доступности визуально.
+   Кросбраузерное тестирование какой то один из этих онлайн сервисов, поддерживают тестирование локального сайта
+      BrowserStack,
+      LambdaTest,
+      CrossBrowserTesting
+   Тестирование производительности: Lighthouse
+   Установка темы на эталонную установку WP
+   В эталонной установке тема должна
+      коректно отображать весь контент отсюда
+         https://raw.githubusercontent.com/WPTT/theme-unit-test/master/themeunittestdata.wordpress.xml
+         https://codex.wordpress.org/Theme_Unit_Test
+   Отправка на ревью в репозиторий wordpress.org
+      для этого нужно
+         скриншот 1200×900
+         readme.txt
+         LICENSE
+      без
+         панели опций
+         core-plugin
+         демо контента
+         документации
+      подробнее здесь
+         https://make.wordpress.org/themes/handbook/review/#theme-review-process
+
+
+=============================  Для Envato необходимо добавить  ============================
+   после того как тема принята на wordpress.org для Envato необходимо добавить
+   Demo Importer
+      Готовые демо (обычно несколько вариантов).
+      Одно-кнопочный импорт (OCDI либо собственный импортер).
+      Контент: XML, WIE (виджеты), JSON (Customizer).
+      18. Трансляция#18 [skladchik.org].mp4
+   Документация
+      19. Трансляция#19 [skladchik.org].mp4  1:42:00
+
+
+   1. Коммерческая структура темы (обязательное)
+
+      WordPress.org принимает «базовые» темы.
+      ThemeForest требует коммерческую упаковку:
+
+      Demo Importer
+
+      Готовые демо (обычно несколько вариантов).
+
+      Одно-кнопочный импорт (OCDI либо собственный импортер).
+
+      Контент: XML, WIE (виджеты), JSON (Customizer).
+
+      Theme Options Panel
+
+      Собственная панель настроек (Redux / Kirki / Customizer API).
+
+      WordPress.org разрешает только Customizer — ThemeForest допускает полноценные options-панели.
+
+      Собственные Widgets + Shortcodes
+
+      Слайдеры, баннеры, иконки, info-box, portfolio-grid и т.д.
+
+      Часто выносятся в плагин companion (требование Envato схоже с WordPress.org — функциональность ≠ тема).
+
+      Customizer Pre-sets / Live Preview
+
+      Готовые наборы настроек, pre-made styles.
+
+      Header / Footer builder (часто желательно).
+
+   2. Компаньон-плагин (обязательно)
+
+      На WordPress.org большинство функций (Custom Post Types, Shortcodes, Widgets, Elementor widgets) запрещены внутри темы.
+      На ThemeForest — допустимы, но желательно вынести в отдельный плагин, иначе получишь soft reject.
+
+      В плагин выносят:
+
+      CPT: Portfolio, Team, Testimonials, Services
+
+      Metaboxes (ACF/MetaBox или собственные)
+
+      Shortcodes
+
+      Custom widgets
+
+      Elementor blocks / Gutenberg blocks
+
+      Demo importer файлы (если удобнее)
+
+   3. Глубокая совместимость (только для Envato)
+
+      Gutenberg compatibility
+
+      Elementor compatibility
+
+      WooCommerce deep integration
+
+      Шаблоны магазина
+
+      Custom product layouts
+
+      Mini cart, Ajax cart
+
+      RTL support (обязательно)
+
+      Translation ready + .pot file
+
+      Child theme (обязательно в комплекте)
+
+      Cross-browser & responsive
+
+      PHP 8.x compatibility
+
+      Accessibility (A11y) минимум базовый
+
+   4. Расширенный дизайн-пакет
+
+      PSD/Figma исходники (часто требуют)
+
+      Демо-сайт, готовый к просмотру
+
+      Навигация между демо (demo switcher)
+
+   5. Стандарты качества кода ThemeForest
+
+      Соответствие Envato WordPress Theme Requirements
+
+      Полный PHPCS:
+
+      WordPress Core
+
+      WordPress Docs
+
+      WordPress VIP
+
+      Скрипты и стили: минифицированные + версии
+
+      Безопасность (sanitization/escaping)
+
+      Производительность:
+
+      Асинхронные скрипты
+
+      Ленивая загрузка картинок
+
+      Оптимизация запросов
+
+      Полное отсутствие ошибок PHP/WP
+
+      Полный HTML5/CSS3 валидатор
+
+   6. Документация (строгий must-have)
+
+      В комплекте должны быть:
+
+      Полная HTML-документация
+
+      Установка/обновление темы
+
+      Импорт демо
+
+      Настройки
+
+      Частые вопросы
+
+      Changelog
+
+      Лицензии на все ассеты
+
+   7. Пакет поставки (полностью обязательная структура)
+
+      Обычно в архиве:
+
+      yourtheme/
+      ├── theme.zip (сама тема)
+      ├── child-theme.zip
+      ├── plugins/
+      │   ├── yourtheme-core.zip
+      │   ├── required-plugins.zip
+      ├── documentation/
+      │   └── index.html
+      ├── demo-content/
+      │   ├── content.xml
+      │   ├── widgets.wie
+      │   ├── customizer.json
+      └── changelog.txt
+
+   8. Дополнительные функции, без которых ThemeForest почти всегда отклоняет
+
+      Mega Menu (часто ожидается)
+
+      Ajax Search
+
+      Page Builder Templates (Elementor/Block templates)
+
+      Blog layouts (несколько вариантов)
+
+      Portfolio layouts (много сеток)
+
+      Header/Footer variations
+
+   9. Лицензирование
+
+      Envato требует:
+
+      Все сторонние библиотеки должны быть GPL или совместимы.
+
+      Font Awesome — ок.
+
+      Google Fonts — ок.
+
+      Иконки/картинки — собственные или свободные (Unsplash, Pexels).
+
+      В документации — список лицензий.
+
+   10. Что делать строго нельзя (причины reject)
+
+      CPT/shortcodes внутри темы (желательно вынести в плагин).
+
+      Демо-контент внутри темы.
+
+      Жёсткое включение плагинов (вместо TGMPA).
+
+      PHP предупреждения/Notice даже в dev.
+
+      Inline CSS/JS без необходимости.
+
+      Запросы к внешним API без явного согласия.
+
+
+
+
+
+=============================  Перечень того что проверяют на Envato ThemeForest    =============================
+
+   безопасность (escape, sanitize, nonce);
+
+   производительность;
+
+   правильную структуру темы;
+
+   наличие обязательных файлов;
+
+   отсутствие плагин-функционала в теме;
+
+   отсутствие внешних зависимостей, грузящихся с CDN;
+
+   правильную работу Customizer;
+
+   демо-импорт;
+
+   правильные enqueues (никаких прямых <script> в шаблонах);
+
+   отсутствие устаревших функций;
+
+   RTL-совместимость;
+
+   доступность (a11y).
+
+
+
+
+
+
+=============================  Перечень обязательных файлов   =============================
+
+
+
+
+
+   по версии GPT
+      обязательные файлы (минимум):
+         style.css
+         index.php
+         functions.php
+         header.php
+         footer.php
+         page.php
+         single.php
+         archive.php
+         search.php
+         404.php
+
+      которые ThemeForest ожидает (иначе reject):
+         header.php
+         footer.php
+         sidebar.php
+         single.php
+         page.php
+         archive.php
+         search.php
+         404.php
+         Папки /assets/, /template-parts/, /inc/
+
+
+
+
+
+   по версии GPT
+      /your-theme/
+      ├── templates/
+      │   ├── about.php          ← Template Name: About Page
+      │   ├── contact.php        ← Template Name: Contact Page
+      │   ├── terms.php          ← Template Name: Terms of Use
+      ├── functions.php
+      ├── page.php               ← default page fallback
+      ├── style.css
+      └── demo-content.xml       ← optional (для импорта)
+
+      ++ 404 Page
+      ++ Comments block
+      ++ main blog page  --?? home.php  список статей или новостей.
+      ++ front-page.php  --?? main static page
+      ++ Contact Us (Контакты) – адрес, карта, форма обратной связи(-)
+      ++ Single Blog Post (Статья блога) – страница для отображения одной статьи.
+      +- шаблон произвольной страницы по умолчанию
+
+      custom post type "project"
+      About Us (О нас) – информация о компании/авторе, миссия, ценности.
+      Services (Услуги) – описание услуг или возможностей, которые предоставляет сайт.
+      Portfolio (Портфолио) – примеры выполненных работ, проектов.
+      FAQ (Часто задаваемые вопросы) – ответы на популярные вопросы.
+      Pricing (Цены) – тарифные планы или информация о стоимости услуг.
+      Testimonials (Отзывы) – отзывы клиентов.
+      Coming Soon (Скоро открытие) – временная страница для анонса сайта.
+      Maintenance Mode (Режим обслуживания) – отображается, когда сайт временно недоступен.
+      Privacy Policy (Политика конфиденциальности) – обязательная страница с политикой обработки данных.
+      Terms and Conditions (Условия использования) – правила и условия пользования сайтом
+
+      Если тема предполагает eCommerce (WooCommerce), то также понадобятся:
+         Shop (Магазин) – главная страница магазина.
+         Single Product (Страница товара) – подробное описание товара.
+         Cart (Корзина) – страница с добавленными товарами.
+         Checkout (Оформление заказа) – финальный шаг перед покупкой.
+         My Account (Личный кабинет) – данные о заказах, настройках пользователя.
+
+
+
+   ??? Исходя из иерархии шаблонов WP, тема должна содержать минимум:
+      Обязательные шаблоны:
+         style.css — главный файл стилей с мета-информацией о теме.
+         index.php — базовый шаблон, обязательный по стандартам WordPress.
+         functions.php — файл с функциями и настройками темы.
+      Основные шаблоны страниц:
+         home.php — для страницы записей (если нет, index.php будет использоваться по умолчанию).
+         single.php — для отображения одиночных записей.
+         page.php — для отдельных страниц.
+         archive.php — для категорий, тегов, авторов и архивов дат.
+         search.php — для отображения результатов поиска.
+         404.php — шаблон страницы ошибки 404.
+      Дополнительные (рекомендуемые) файлы:
+         header.php — шапка сайта.
+         footer.php — подвал сайта.
+         sidebar.php — боковая панель (если используется).
+         comments.php — шаблон комментариев.
+      Шаблоны для улучшенной структуры:
+         category.php — для категорий (если нужен уникальный дизайн).
+         tag.php — для страниц тегов.
+         author.php — для страниц автора.
+         date.php — для архивов по дате.
+      Дополнительные файлы для совместимости с Envato:
+         customizer.php (в inc/) — настройка темы через WordPress Customizer.
+         theme-options.php — если есть панель настроек темы.
+         readme.txt — документация по установке и настройке.
+         screenshot.png — изображение предпросмотра темы (880x660 px).
+
+
+
+
+
+
+
+
+=============================  Примеры файловой структуры  =============================
+
+   Универсальная структура темы, принятую на ThemeForest (оптимально для Elementor, Gutenberg и кастомных шаблонов)
+      theme/
+      ├─ style.css
+      ├─ functions.php
+      ├─ index.php
+      ├─ front-page.php
+      ├─ page.php
+      ├─ single.php
+      ├─ archive.php
+      ├─ 404.php
+      │
+      ├─ template-parts/
+      │   ├─ header/
+      │   ├─ footer/
+      │   ├─ content/
+      │   ├─ sections/
+      │   └─ hero.php
+      │
+      ├─ templates/
+      │   ├─ page-about.php
+      │   ├─ page-contact.php
+      │   └─ page-terms.php
+      │
+      ├─ inc/
+      │   ├─ setup.php        // поддержка темы, меню, миниатюры
+      │   ├─ enqueue.php      // стили и скрипты
+      │   ├─ customizer.php   // кастомайзер
+      │   ├─ blocks/          // Gutenberg-блоки
+      │   └─ elementor/       // виджеты Elementor
+      │
+      └─ assets/
+         ├─ css/
+         ├─ js/
+         ├─ images/
+         └─ scss/

@@ -1,9 +1,12 @@
+body.page-template {
+  display: flex;
+}
+
 .rmbt-templates-page {
   .templates-page-section-title {
     width: 100%;
   }
-
-  .templates-page-section-title h2 {
+  s .templates-page-section-title h2 {
     margin-top: 0px;
     margin-bottom: 0px;
   }
@@ -119,13 +122,18 @@
       font-family: RobotoFlex;
 
       .to(1330px,{
-    padding-left: 75px;
-    padding-right: 30px;
-    });
+        padding-left: 75px;
+        padding-right: 30px;
+        });
 
       position: relative;
       border-top: none;
       top: 0px;
+
+      .tabs__body {
+        display: none;
+      }
+
       .tabs__body-active {
         width: 100%;
         display: flex !important;

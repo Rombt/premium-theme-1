@@ -53,6 +53,17 @@ function rmbt_theme_scripts() {
 }
 add_action( 'wp_enqueue_scripts', 'rmbt_theme_scripts', 20 );
 
+
+//!!!
+add_filter(
+	'theme_page_templates',
+	function ( $post_templates ) {
+		$post_templates['pages/templates/templates-page.php'] = 'Page Templates';
+		return $post_templates;
+	}
+);
+
+
 /**
  * Set up theme defaults and register support for various WordPress features.
  *

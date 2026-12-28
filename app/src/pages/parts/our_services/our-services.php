@@ -7,7 +7,10 @@
 
 defined( 'ABSPATH' ) || exit;
 
-global $rmbt_theme_options; ?>
+global $rmbt_theme_options; 
+$rmbt_theme_options = is_array( $rmbt_theme_options ) ? $rmbt_theme_options : array();
+?>
+
 
 <div class="rmbt-full-width rmbt-our-services-full-width">
 	<section class="rmbt-container rmbt-our-services"

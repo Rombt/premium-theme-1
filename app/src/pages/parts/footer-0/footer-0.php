@@ -15,7 +15,7 @@ defined( 'ABSPATH' ) || exit;
 	<div class="rmbt-footer-0-full-width__bg">
 		<div class="wrap-img">
 			<?php // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
-			echo rmbt_redux_img( 'rmbt-bg_footer-img', 'rmbt-bg_footer-img_alt' );
+			// echo rmbt_redux_img( 'rmbt-bg_footer-img', 'rmbt-bg_footer-img_alt' );
 			?>
 		</div>
 	</div>

@@ -5,7 +5,8 @@
  * @package rmbt
  */
 
-get_header(); ?>
+get_header(); 
+?>
 
 <main>
 
